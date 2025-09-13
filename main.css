@@ -1,0 +1,502 @@
+.logo{
+    font-family: Exo 2;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 38.4px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #779611;
+    }
+
+.nav-list{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 500;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: coral;
+
+}
+.nav-list{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 500;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #707070;
+
+}
+.nav-list-link{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 500;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #707070;
+}
+.shop-title{
+    font-family: Exo 2;
+font-size: 48px;
+font-weight: 600;
+line-height: 57.6px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#779611;
+
+}
+.shop-text{
+    font-family: Montserrat;
+font-size: 24px;
+font-weight: 400;
+line-height: 29.26px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#000000;
+
+}
+.shop-list{
+    font-family: Montserrat;
+font-size: 32px;
+font-weight: 400;
+line-height: 39.01px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#F9F9F9;
+
+}
+.shop-list-{
+    font-family: Exo 2;
+font-size: 36px;
+font-weight: 600;
+line-height: 43.2px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#779611;
+
+
+}
+.shop-list-title{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.shop-list-text{
+    font-family: Montserrat;
+font-size: 24px;
+font-weight: 400;
+line-height: 29.26px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #779611;
+}
+.shop-list-{
+    font-family: Montserrat;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24.38px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+color: #000000;    
+}
+.shop-list-title{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #779611;
+}
+.shop-list-text{
+    font-family: Montserrat;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24.38px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+color: #000000;    
+}
+.shop-list-{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.shop-list-title{
+    font-family: Montserrat;
+font-size: 24px;
+font-weight: 400;
+line-height: 29.26px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #779611;
+}
+.shop-list-text{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.subscription-title{
+    font-family: Montserrat;
+font-size: 24px;
+font-weight: 400;
+line-height: 29.26px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #779611;
+
+}
+.subscription-text{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.subscription-list{
+    font-family: Montserrat;
+font-size: 24px;
+font-weight: 400;
+line-height: 29.26px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #779611;
+}
+.subscription-list-item{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.subscription-list-title{
+    font-family: Montserrat;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 29.26px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+color: #779611;    
+}
+.subscription-list-text{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.subscription-list-item{
+    font-family: Exo 2;
+font-size: 24px;
+font-weight: 500;
+line-height: 28.8px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #779611;
+}
+.subscription-list-title{
+    font-family: Exo 2;
+font-size: 48px;
+font-weight: 600;
+line-height: 57.6px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #779611;
+}
+.subscription-list-text{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #26ff00;
+}
+.aboutus-title{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.about-us-text{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #51ff00;
+}
+.about-us-text{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.about-us-title{font-family: Montserrat;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24.38px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+color: #15ff00;       
+}
+.about-us-text{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.about-us-text{
+    font-family: Montserrat;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24.38px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+color: #00ff40;    
+}
+.about-us-text{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.about-us-title{font-family: Montserrat;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24.38px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    
+color: #000000;}
+.about-us-text{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.aboutus-title{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.about-us-title{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+.about-us-text{
+    font-family: Montserrat;
+font-size: 20px;
+font-weight: 400;
+line-height: 24.38px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+h1,h2,h3,p{
+    margin: 0;
+}
+
+    a{
+        text-decoration: none;
+    }
+    
+    address{
+        font-style: normal;
+    }
+.header{
+    padding-bottom: 41px;
+    padding-top: 41px;
+}
+.hero{
+    padding-top:193px;
+    padding-bottom:194px;
+}
+.shop{
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.subscription{
+    padding-bottom: 80px;
+    padding-top: 80px;
+}
+.about-us{
+padding-top: 114px;
+padding-bottom: 114px;
+}
+.footer{
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
+.box{
+    margin: 0 auto;
+    width: 1200px;
+    outline: 2 px solid black;
+}
+
+
+
+
+.header-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+.nav-list{ 
+    display: flex;
+    gap: 50px;
+}
+.shop-list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.Subscription-list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.header-box{
+    display: flex;
+    
+}
+
+
+div{
+    display: flex;
+    background-color: rgb(52, 242, 0);
+    justify-content: space-between;
+    gap: 30px;
+    text-align: center; 
+}
+img{
+    display: flex;
+}
+.footer{
+    display: flex;
+justify-items: center;
+justify-content: space-between;
+
+ background-color: #159611;
+}
+
+.footer-list{
+    display: inline-block;
+justify-content: space-between;
+
+    }
+
+    a:hover{
+        color: rgb(11, 48, 7);
+        
+    }
+    a{
+        transition: 2s;
+    }
+    
+    .logo:hover{
+     transform: rotate(360deg);
+    }
+    img:hover{
+        transform: scale(0.8111);
+        cursor: pointer;
+        
+    
+    
+    }
+    img{
+        transition: 2s;
+    
+    }
